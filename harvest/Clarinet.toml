@@ -1,0 +1,11 @@
+[project]
+name = "harvest"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.cognoscenti]
+path = "contracts/cognoscenti.clar"
+depends_on = []
